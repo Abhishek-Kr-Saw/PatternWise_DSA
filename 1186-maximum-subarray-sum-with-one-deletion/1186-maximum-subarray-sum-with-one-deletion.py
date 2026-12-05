@@ -1,7 +1,7 @@
 class Solution:
     def maximumSum(self, arr: list[int]) -> int:
         nodelete = arr[0]
-        onedelete,v2 = float('-inf'),float('-inf')
+        onedelete= float('-inf')
         res = arr[0]
         for i in range(1,len(arr)):
             prevnodelete = nodelete
