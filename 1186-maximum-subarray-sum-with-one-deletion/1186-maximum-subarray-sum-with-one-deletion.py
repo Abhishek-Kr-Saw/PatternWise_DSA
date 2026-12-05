@@ -9,11 +9,10 @@ class Solution:
 
             nodelete = max(nodelete+arr[i] , arr[i])
 
-            if(prevonedelete == float('-inf')): v2 = arr[i]
+            if(prevonedelete == float('-inf')):
+                onedelete = prevnodelete
             else:
-                v2 = prevonedelete + arr[i]
-
-            onedelete = max(v2, prevnodelete)
+                onedelete = max(prevonedelete + arr[i], prevnodelete)
 
             res = max(res, max(onedelete, nodelete))
 
