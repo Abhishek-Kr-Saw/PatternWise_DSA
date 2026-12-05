@@ -7,11 +7,16 @@ class Solution:
             prevnodelete = nodelete
             prevonedelete = onedelete
 
+            # Maximum subarray sum without deletion
             nodelete = max(nodelete+arr[i] , arr[i])
 
-            if(prevonedelete == float('-inf')):
+            if(prevonedelete == float('-inf')): 
+                # No deletion happened previously -> delete current element
                 onedelete = prevnodelete
-            else:
+            else: 
+                # Two choices:
+                # 1. A deletion already happened -> include current element
+                # 2. No deletion happened previously -> delete current element
                 onedelete = max(prevonedelete + arr[i], prevnodelete)
 
             res = max(res, max(onedelete, nodelete))
