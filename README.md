@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0904-fruit-into-baskets) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0202-happy-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0904-fruit-into-baskets) |
 ## Linked List
 |  |
