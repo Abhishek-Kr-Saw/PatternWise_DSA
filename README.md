@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0016-3sum-closest) |
 | [0053-maximum-subarray](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -50,11 +51,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0016-3sum-closest) |
+| [0056-merge-intervals](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0075-sort-colors) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
