@@ -1,5 +1,5 @@
 class Solution:
-    def intersaction(self,arr1: list[list[int]], arr2: list[list[int]]) -> list[int]: 
+    def intersaction(self,arr1: list[int], arr2: list[int]) -> list[int]: 
         s1,e1 = arr1
         s2,e2 = arr2
 
