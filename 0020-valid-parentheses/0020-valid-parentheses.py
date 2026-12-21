@@ -1,11 +1,13 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         st = []
+        mp = {')': '(', '}': '{', ']': '['}
         for ch in s:
-            if len(st) == 0: st.append(ch)
-            elif ch == ')' and st[-1] == '(': st.pop()
-            elif ch == '}' and st[-1] == '{': st.pop()
-            elif ch == ']' and st[-1] == '[': st.pop()
-            else: st.append(ch)
-        return len(st) == 0
-             
+            if ch in mp:
+                if not st or st[-1] != mp[ch]: return False
+                st.pop()
+
+            else:
+                st.append(ch)
+
+        return not st
