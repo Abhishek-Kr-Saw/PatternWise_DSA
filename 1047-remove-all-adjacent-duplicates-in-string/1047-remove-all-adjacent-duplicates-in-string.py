@@ -11,8 +11,7 @@ class Solution:
 
         ans = []
         while stack:
-            ans.append(stack[-1])
-            stack.pop()
+            ans.append(stack.pop()) 
 
         ans =  "".join(ans)
         ans = ans[::-1]
