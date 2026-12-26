@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0071-simplify-path) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0071-simplify-path) |
 | [0503-next-greater-element-ii](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
