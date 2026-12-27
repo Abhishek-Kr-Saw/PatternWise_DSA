@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1189-maximum-number-of-balloons) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0202-happy-number) |
 | [0383-ransom-note](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0409-longest-palindrome](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0525-contiguous-array](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/1189-maximum-number-of-balloons) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/Abhishek-Kr-Saw/PatterWise_DSA/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
