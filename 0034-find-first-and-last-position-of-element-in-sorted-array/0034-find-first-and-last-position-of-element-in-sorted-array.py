@@ -3,7 +3,7 @@ class Solution:
         # code here
         low = 0
         high = len(arr) - 1
-        ans = -1       
+        ans = high + 1      
         while low <= high:
             mid = low + (high - low) // 2
             if arr[mid] >= x:
